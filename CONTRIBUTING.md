@@ -1,0 +1,1 @@
+Contributions welcome. Please open issues for bugs and feature requests. For code contributions, open a pull request with tests and a description of the change.
